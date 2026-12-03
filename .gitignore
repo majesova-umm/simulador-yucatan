@@ -1,0 +1,5 @@
+.venv/
+.streamlit/secrets.toml
+__pycache__/
+.DS_Store
+app_v1.py
