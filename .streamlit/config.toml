@@ -1,5 +1,6 @@
 [server]
 headless = true
+enableAgentApi = true
 
 [browser]
 gatherUsageStats = false
